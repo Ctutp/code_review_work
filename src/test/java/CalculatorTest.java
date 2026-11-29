@@ -1,31 +1,39 @@
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 class CalculatorTest {
 
+    private Calculator calculator;
+
+    @BeforeEach
+    void setCalculator() {
+        calculator = new Calculator();
+    }
+
     @Test
     void add() {
-        //TODO inser your realisation in test-method add
+        assertEquals(11, calculator.add(4, 7));
     }
 
     @Test
     void dif() {
-        //TODO inser your realisation in test-method dif
+        assertEquals(5, calculator.dif(10, 5));
     }
 
     @Test
     void div() {
-        //TODO inser your realisation in test-method div
+        assertEquals(5, calculator.div(25, 5));
     }
 
     @Test
     void times() {
-        //TODO inser your realisation in test-method times
+        assertEquals(100, calculator.times(50, 2));
     }
 
     @Test
     void solver() {
-        //TODO inser your realisation in test-method solver
+        assertEquals(52, calculator.solver());
     }
 }
