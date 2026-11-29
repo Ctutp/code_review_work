@@ -7,6 +7,10 @@ class CalculatorTest {
 
     private Calculator calculator;
 
+
+
+
+
     @BeforeEach
     void setCalculator() {
         this.calculator = new Calculator();
@@ -14,26 +18,26 @@ class CalculatorTest {
 
     @Test
     void add() {
-        assertEquals(10, calculator.add(5, 5));
+        assertEquals(14, calculator.add(7,7));
     }
 
     @Test
     void dif() {
-        assertEquals(10, calculator.dif(15, 5));
+        assertEquals(1, calculator.dif(3,2));
     }
 
     @Test
     void div() {
-        assertEquals(10, calculator.div(30, 3));
+        assertEquals(4, calculator.div(12,3));
     }
 
     @Test
     void times() {
-        assertEquals(25, calculator.times(5, 5));
+        assertEquals(50, calculator.times(10,5));
     }
 
     @Test
     void solver() {
-        assertEquals(52, calculator.solver());
+        assertEquals(67, calculator.solver());
     }
 }
