@@ -1,17 +1,19 @@
 public class Calculator {
     public int add(int a, int b){
-        //TODO inser your realisation in method add
+        return a+b;
     }
     public int dif(int a, int b){
-        //TODO inser your realisation in method dif
+        return a - b;
     }
+
+
     public int div(int a, int b){
-        //TODO inser your realisation in method div
+        return a/b;
     }
     public int times(int a, int b){
-        //TODO inser your realisation in method times
+        return a*b;
     }
     public int solver(){
-        //TODO inser your realisation in method solver
+        return add(7,7) - dif(3,2) +div(12,3) + times(10,5);
     }
 }
